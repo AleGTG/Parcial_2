@@ -98,11 +98,11 @@ def pedir_dato_validado(key:str, key_int_1:str, key_int_2:str, mensaje:str):
     nuevo_dato = validar_espacio_inicial(nuevo_dato, "No puede iniciar con espacios: ")
     if key == key_int_1 or key == key_int_2:
         while validar_numero(nuevo_dato) == False:
-            nuevo_dato = input(f"ERROR!!! un numero: ")
+            nuevo_dato = input(f"ERROR!!! Ingrese un numero: ")
         nuevo_dato = int(nuevo_dato)
     else:
         while determinar_texto(nuevo_dato) == False:
-            nuevo_dato = input(f"ERROR!!! ingrese texto: ")
+            nuevo_dato = input(f"ERROR!!! Ingrese texto: ")
     return nuevo_dato
 
 

@@ -24,7 +24,7 @@ def buscar_elemento(lista:list, dato)->bool:
 def obtener_values(lista:list, key:str)->list:
     '''
     Brief: Recorre una lista de diccionarios y obtiene todos los
-    valores únicos asociados a la clave indicada.
+    valores unicos asociados a la clave indicada
 
     lista: lista de diccionarios que será recorrida
 
@@ -35,9 +35,9 @@ def obtener_values(lista:list, key:str)->list:
     '''
 
     valores = []
-    for personaje in lista:
-        if buscar_elemento(valores, personaje[key]) == False:
-            valores.append(personaje[key])
+    for diccionario in lista:
+        if buscar_elemento(valores, diccionario[key]) == False:
+            valores.append(diccionario[key])
     return valores
 
 def buscar_diccionario(lista:list, dato:int, key:str):
@@ -58,9 +58,9 @@ def buscar_diccionario(lista:list, dato:int, key:str):
     '''
 
     retorno = None
-    for usuario in lista:
-        if comparar_valores(usuario[key], dato) == True:
-            retorno = usuario
+    for diccionario in lista:
+        if comparar_valores(diccionario[key], dato) == True:
+            retorno = diccionario
 
     return retorno
 
@@ -94,8 +94,8 @@ def obtener_mayor_cantidad(lista:list, key:str)->int:
     todas las listas asociadas a la clave especificada
     '''
     mayor = contar_lista(lista[0][key])
-    for personaje in lista:
-        cantidad = contar_lista(personaje[key])
+    for diccionario in lista:
+        cantidad = contar_lista(diccionario[key])
         if cantidad > mayor:
             mayor = cantidad
     return mayor

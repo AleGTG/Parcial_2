@@ -42,7 +42,7 @@ def capsule_corp_menu ():
             print("\n --- DATOS EXTRAIDOS EXITOSAMENTE ---")
             datos = funciones_json.leer_json()
             dato_extraidos = True
-        elif opciones != 0 and dato_extraidos == False:
+        elif dato_extraidos == False:
             print("\n --- PRIMERO DEBE TRAER LOS DATOS ---")
         elif opciones == 2:
             print("\n --- FILTRAR POR RAZA --- ")

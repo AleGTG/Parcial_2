@@ -99,16 +99,16 @@ def validar_numero(string: str) -> bool:
     numeros. En caso contrario, o si la cadena esta vacia,
     retorna False
     '''
-
+    bandera = True
     if len(string) == 0:
-        return False
+        bandera = False
         
     for i in range(len(string)):
         numero = ord(string[i])
         if numero < 48 or numero > 57: 
-            return False  
+            bandera = False  
             
-    return True
+    return bandera
 
 def determinar_texto(string: str) -> bool:
     '''
